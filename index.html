@@ -177,7 +177,7 @@
   <section class="summary">
     <h2>Summary</h2>
     <p>I turn ambiguous ideas into working software, fast. For 13 years I have prototyped interactive systems that help people reason about complex problems, from MIT's CityScope tangible interface to live investor platforms.</p>
-    <p>Today I am the sole engineer behind Outliers Fund's digital infrastructure: 12 production applications and roughly 2,400 commits since 2025. In parallel, as Associate Professor at Chiba Tech's Henkaku Center, I designed and built Compass, a registry and governance platform for a new graduate school, and an AI-native capstone course. Both platforms are designed so people can work with their data through their own personal AI, not only through screens. I work end to end, from concept sketch and interaction design through backend, deployment and daily use.</p>
+    <p>Today I am the sole engineer behind Outliers Fund's digital infrastructure: 12 production applications and roughly 2,400 commits since 2025. In parallel, as Associate Professor at Chiba Tech's Henkaku Center, I designed and built Compass, a registry and governance platform for a new graduate school, and an AI-native capstone course. At Outliers I built an MCP connector that lets the whole team use their own AI assistants to reach every core function of the fund, reading and contributing directly. It has greatly increased what our small team gets done. Compass follows the same principle: people work with their data through their own personal AI, not only through screens. I work end to end, from concept sketch and interaction design through backend, deployment and daily use.</p>
   </section>
 
   <section>
@@ -188,7 +188,8 @@
       <p class="title">CTO &amp; Head of Research · Tokyo</p>
       <p>Designed, built and run the venture fund's whole digital stack as its only engineer: 12 production apps, about 2,400 commits.</p>
       <ul>
-        <li><strong>Platform backend (Nexus):</strong> FastAPI + PostgreSQL on AWS. Handles JWT auth, per-tool access grants, Plaid bank feeds, transactional email (SES) and a fund-accounting engine for capital accounts, fees, carry and quarterly statements. Built AI-native: an OAuth 2.1 MCP server exposes due diligence, expenses and read-only fund data as a single connector, so staff can work through their own AI assistant within their own permissions, with every action logged under their name.</li>
+        <li><strong>Outliers Fund AI connector (MCP):</strong> one connector gives every team member's AI assistant (such as Claude) access to all core functions: due diligence, expenses, fund administration, investor news, deal chats and roadshows. It has more than 100 tools, each running with that person's own permissions. Assistants read freely and write when asked. Changes, approvals and emails to outsiders need the person's confirmation, and every action is logged under their name. The whole team now works and contributes through their AI, which has greatly increased the output of a small team.</li>
+        <li><strong>Platform backend (Nexus):</strong> FastAPI + PostgreSQL on AWS. Handles JWT auth, per-tool access grants, Plaid bank feeds, transactional email (SES) and a fund-accounting engine for capital accounts, fees, carry and quarterly statements. Serves the MCP connector through its own OAuth 2.1 server.</li>
         <li class="x"><strong>Outliers HQ:</strong> the internal operations portal for books, fund administration, LP records, deal pipeline, expense claims and pay runs, firm policies and user admin. Includes a client-side scenario modeler for fund and per-LP returns, plus interactive models for partner economics.</li>
         <li class="x"><strong>Investor Portal:</strong> where LPs see their capital accounts, statements and documents, scoped on the server per investor. Its News tab and email digests bring LPs news from the companies in their funds, drafted and previewed by staff before release.</li>
         <li class="x"><strong>Pulse:</strong> team coordination on Discord, where a bot posts a daily digest of significant platform activity and lets Claude read, summarize and post to the team's channels.</li>
@@ -294,7 +295,7 @@
 
     <div class="role">
       <div class="role-head"><h3>Outliers Fund platform</h3><span class="when">2025 – present</span></div>
-      <p>A full-stack fund-operations system built and run by one person: accounting, LP reporting, investor and deal portals, and access control. Real investors and staff use it every day (details under Experience).</p>
+      <p>A full-stack fund-operations system built and run by one person: accounting, LP reporting, investor and deal portals, access control, and an MCP connector through which the whole team works with their AI assistants. Real investors and staff use it every day (details under Experience).</p>
     </div>
 
     <div class="role">
