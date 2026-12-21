@@ -77,6 +77,8 @@
   h2 + .role { border-top: 0; padding-top: 4px; }
   .role-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
   .role-head h3 { font-size: 19px; letter-spacing: -0.01em; margin: 0; }
+  .role-head h3:has(.logo) { display: flex; align-items: center; gap: 10px; }
+  .logo { width: 28px; height: 28px; flex: none; border-radius: 5px; background: #fff; box-shadow: 0 0 0 1px var(--rule); object-fit: cover; }
   .role-head .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
   .role .title { color: var(--muted); margin: 2px 0 8px; font-size: 15px; }
   .role p { margin: 0 0 8px; }
@@ -133,6 +135,7 @@
     .summary p { font-size: 9.5pt; margin-bottom: 6pt; }
     .role { padding: 8pt 0 10pt; }
     .role-head h3 { font-size: 10.5pt; }
+    .logo { width: 14pt; height: 14pt; }
     .role-head .when, .role .title { font-size: 9pt; }
     .role .title { margin: 0 0 4pt; }
     li { margin-bottom: 3pt; }
@@ -184,7 +187,7 @@
     <h2>Experience</h2>
 
     <div class="role">
-      <div class="role-head"><h3>Outliers Fund</h3><span class="when">2025 – present</span></div>
+      <div class="role-head"><h3><img class="logo" src="media/logos/outliers-fund.jpg" width="28" height="28" alt="">Outliers Fund</h3><span class="when">2025 – present</span></div>
       <p class="title">CTO &amp; Head of Research · Boston</p>
       <p>Design, build and run the venture fund's whole digital stack as its only engineer.</p>
       <ul>
@@ -200,7 +203,7 @@
     </div>
 
     <div class="role">
-      <div class="role-head"><h3>Chiba Institute of Technology, Henkaku Center</h3><span class="when">2024 – present</span></div>
+      <div class="role-head"><h3><img class="logo" src="media/logos/chiba-tech.svg" width="28" height="28" alt="">Chiba Institute of Technology, Henkaku Center</h3><span class="when">2024 – present</span></div>
       <p class="title">Associate Professor · Narashino, Japan</p>
       <ul>
         <li>Co-founded the Graduate School of Design &amp; Science (SDS), which opened in April 2026. Lead research on human-coordination technology at the Henkaku Center for Radical Transformation.</li>
@@ -213,7 +216,7 @@
     </div>
 
     <div class="role">
-      <div class="role-head"><h3>On Cue Design LLC</h3><span class="when">2015 – present</span></div>
+      <div class="role-head"><h3><img class="logo" src="media/logos/on-cue-design.png" width="28" height="28" alt="">On Cue Design LLC</h3><span class="when">2015 – present</span></div>
       <p class="title">Principal · Cambridge, MA</p>
       <ul>
         <li>Build interactive simulations of complex systems<span class="x"> for business planning, client engagement and education</span>. Clients include Airbus, GSK, Walmart, Lend Lease and Gensler.</li>
@@ -221,7 +224,7 @@
     </div>
 
     <div class="role">
-      <div class="role-head"><h3>Enhance (Enhance Experience Inc.)</h3><span class="when">2020 – 2024</span></div>
+      <div class="role-head"><h3><img class="logo" src="media/logos/enhance.jpg" width="28" height="28" alt="">Enhance (Enhance Experience Inc.)</h3><span class="when">2020 – 2024</span></div>
       <p class="title">Design Technologist · Tokyo</p>
       <p class="x">R&amp;D of human-computer interaction for enhanced cognition, creativity and human flourishing at <a href="https://enhance-experience.com" target="_blank" rel="noopener">Enhance</a>.<span class="x"> Prototyped spatial-intelligence applications that let people see and navigate meaning as space.</span></p>
       <ul>
@@ -237,7 +240,7 @@
     </div>
 
     <div class="role">
-      <div class="role-head"><h3>University of Tokyo, Graduate School of Frontier Sciences</h3><span class="when">2019 – 2024</span></div>
+      <div class="role-head"><h3><img class="logo" src="media/logos/utokyo.jpg" width="28" height="28" alt="">University of Tokyo, Graduate School of Frontier Sciences</h3><span class="when">2019 – 2024</span></div>
       <p class="title">Special Project Researcher · Tokyo</p>
       <ul>
         <li>Led the design and build of a lab-wide simulation platform, so researchers could deploy their models as usable tools.</li>
@@ -245,7 +248,7 @@
     </div>
 
     <div class="role">
-      <div class="role-head"><h3>Massachusetts Institute of Technology</h3><span class="when">2013 – present</span></div>
+      <div class="role-head"><h3><img class="logo" src="media/logos/mit.jpg" width="28" height="28" alt="">Massachusetts Institute of Technology</h3><span class="when">2013 – present</span></div>
       <p class="title">Research and teaching roles · Cambridge, MA</p>
       <ul>
         <li><strong>Media Lab, Changing Places Group</strong> — Research Scientist (2013 – 2017). Invented the <a href="https://ira.mit.edu/tactile-matrix" target="_blank" rel="noopener">Tactile Matrix (CityScope)</a>, a tangible platform that pairs real-time computation with projection mapping. Won and ran research contracts with GSK, Walmart and the Singapore Government.</li>
